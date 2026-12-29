@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirma.ai</title>
+    <link rel="stylesheet" href="../css/metodos de checagem.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+     <!--Barra de pesquisa-->
+    <div class="barraPesquisa">
+        <input type="text" class="caixa" placeholder="Pesquisar">
+        <a href="#"><i id="lupaPesquisa" class="fa-solid fa-magnifying-glass"></i></a>
+    </div>
+
+    <!--Menu lateral-->
+    <button id="abrirFecharMenu" aria-label="Abrir e fechar menu">
+        <i id="iconeMenu" class="fa-solid fa-bars"></i>
+    </button>
+    <div id="fundoMenu"></div>
+    <aside id="menuLateral">
+        <div class="topoMenu"></div>
+    <ul id="itensMenuLateral">
+        <li><a class="itemMenu" href="../html/inicio.html" target="_self"><i class="fa-solid fa-house"></i> Início</a></li>
+        <li><a class="itemMenu" href="../html/verificar noticia.html" target="_self"><i class="fa-solid fa-magnifying-glass"></i> VerificadorIA</a></li>
+        <li><a class="itemMenu" href="../html/checagens.html" target="_self"><i class="fa-solid fa-book"></i> Notícias verificadas</a></li>
+        <li><a class="itemMenu" href="../html/sobre nos.html" target="_self"><i class="fa-solid fa-circle-exclamation"></i> Sobre nós</a></li>
+    </ul>
+    <div class="usuario">
+        <a id="login" href="../html/perfil usuario.html" target="_self"><i class="fa-solid fa-circle-user"></i> Perfil do usuário</a>
+    </div>
+        </aside>
+
+    <!--Cabeçalho site-->
+    <header class="cabecalhoInicio">
+    <div class="blocoInformacoes"> 
+        <h1 id="nomeSiteCabecalho">Confirma.ai
+            <i class="raioCabecalho fa-solid fa-bolt"></i>
+        </h1>
+    </div>
+    </header>
+    
+    <!--Barra de navegação horizontal-->
+    <nav class="barraNavegacao">
+        <ul class="paginas">
+        <li><a href="../html/inicio.html" target="_self">Início</a></li>
+        <li><a href="../html/checagens.html" target="_self">Checagens</a></li>
+        <li><a href="../html/em alta.html" target="_self">Em Alta</a></li>
+        <li><a href="../html/verificar noticia.html" target="_self">Verificar Notícia</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <!--Metodos de checagem-->
+    <div class="metodosChecagem">
+        <ul>
+            <li><h2 class="tituloMetodos"><i class="fa-solid fa-magnifying-glass"></i> Como Verificamos as Informações</h2></li>
+        </ul>
+        <p class="explicacaoMetodologias">Conheça nossa metodologia de checagem de fatos.</p>
+    </div>
+    <div class="todosMetodos">
+        <div class="metodos">
+            <h2 class="titulosMetodos">Checagem de agências</h2>
+            <p class="descricaoMetodos">Procuramos se a informação já foi verificada por agências especializadas. Comparamos o texto com as checagens que existem e só aceitamos a mais parecida se notícias recentes também confirmarem.</p>
+            <i class="elementosMetodos fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="metodos">
+            <h2 class="titulosMetodos">Notícias e fontes oficiais</h2>
+            <p class="descricaoMetodos">Procuramos notícias recentes sobre o assunto e damos mais peso a veículos confiáveis. Notícias que não têm relação direta com o fato são descartadas, para não confirmar algo por engano.</p>
+            <i class="elementosMetodos fa-solid fa-globe"></i>
+        </div>
+        <div class="metodos">
+            <h2 class="titulosMetodos">Explicação da IA</h2>
+            <p class="descricaoMetodos">Uma inteligência artificial que compara as evidências encontradas e escreve um resumo em linguagem simples, explicando por que chegamos àquele resultado. </p>
+            <i class="elementosMetodos fa-solid fa-lightbulb"></i>
+        </div>
+        <div class="metodos">
+            <h2 class="titulosMetodos">Análise automatizada</h2>
+            <p class="descricaoMetodos">Só entra quando não encontramos nenhuma fonte. Um modelo de machine learning avalia o padrão de escrita do texto. É uma estimativa: ele não prova que os fatos são verdadeiros.</p>
+            <i class="elementosMetodos fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="metodos">
+            <h2 class="titulosMetodos">Veredito</h2>
+            <p class="descricaoMetodos">Você recebe o resultado: Verdadeiro, Falso, Meia Verdade ou Não foi possível verificar, junto com a explicação e as fontes usadas na análise.</p>
+            <i class="elementosMetodos fa-solid fa-check"></i>
+        </div>
+    </div>
+
+    <!--Linha gradiente-->
+        <div class="linha">
+            <ol class="linhaEtapas">
+            <li class="etapas etapa1"></li>
+            <li class="etapas etapa2"></li>
+            <li class="etapas etapa3"></li>
+            <li class="etapas etapa4"></li>
+            <li class="etapas etapa5"></li>
+            </ol>
+        </div>
+
+    <!--Fontes-->
+        <div class="fontes">
+        <ul>
+            <li><h2 class="tituloFontes"><i class="fa-solid fa-globe"></i> Fontes que utilizamos</h2></li>
+        </ul>
+        <p class="quaisFontes">Conheça as fontes que usamos e quanto cada uma pesa no resultado</p>
+        </div>
+
+    <!--Fontes usadas-->
+    <div class="fontesUsadas">
+    <!--Quadrado 1-->
+        <div class="tipoFontes fonte1">
+            <div class="faixasTopo"></div>
+            <div class="iconesFontes"><i class="fa-solid fa-shield"></i></div>
+            <h2 class="asFontes">Agências de checagem</h2>
+            <p class="descricaoFontes">Checagens já publicadas por agências especializadas, reunidas pela ferramenta Fact Check Tools, do Google. É a primeira fonte que consultamos e a que tem prioridade.</p>
+            <div class="confiabilidade">
+                <h3 class="quadrado1">Confiança alta</h3>
+                <p>Consultado primeiro</p>
+            </div>
+        </div>
+
+    <!--Quadrado 2-->
+        <div class="tipoFontes fonte2">
+            <div class="faixasTopo"></div>
+            <div class="iconesFontes"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h2 class="asFontes">Fontes confiáveis</h2>
+            <p class="descricaoFontes">Órgãos do governo e instituições reconhecidas, que publicam dados e comunicados sobre o tema. Têm peso maior que sites sem identificação clara.</p>
+            <div class="confiabilidade">
+                <h3 class="quadrado2">Confiança alta</h3>
+                <p>Dados e comunicados</p>
+            </div>
+        </div>
+
+    <!--Quadrado 3-->
+        <div class="tipoFontes fonte3">
+            <div class="faixasTopo"></div>
+            <div class="iconesFontes"><i class="fa-solid fa-microphone"></i></div>
+            <h2 class="asFontes">Veículos jornalísticos</h2>
+            <p class="descricaoFontes">Notícias recentes sobre o assunto, encontradas por busca na web. Cada veículo recebe um peso conforme sua confiabilidade, e sites de entretenimento e opinião ficam de fora.</p>
+            <div class="confiabilidade">
+                <h3 class="quadrado3">Confiança alta</h3>
+                <p>Confirma as checagens</p>
+            </div>
+        </div>
+
+    <!--Quadrado 4-->
+        <div class="tipoFontes fonte4">
+            <div class="faixasTopo"></div>
+            <div class="iconesFontes"><i class="fa-solid fa-brain"></i></div>
+            <h2 class="asFontes">Inteligência artificial</h2>
+            <p class="descricaoFontes">A IA não é uma fonte de fatos. Ela só lê o que as outras fontes encontraram e escreve um resumo simples, com o assunto identificado.</p>
+            <div class="confiabilidade">
+                <h3 class="quadrado4">Apoio</h3>
+                <p>Explica, não comprova</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/javascript.js"></script>
+</body>
+</html>
