@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirma.ai</title>
+    <link rel="stylesheet" href="../css/inicio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  
+
+    <!--Barra de pesquisa-->
+    <div class="barraPesquisa">
+        <input type="text" class="caixa" placeholder="Pesquisar">
+        <a href="#"><i id="lupaPesquisa" class="fa-solid fa-magnifying-glass"></i></a>
+    </div>
+
+    <!--Menu lateral-->
+    <button id="abrirFecharMenu" aria-label="Abrir e fechar menu">
+    
+    </button>
+        <span id="iconeMenu">☰</span>
+    </button>
+    <div id="fundoMenu"></div>
+    <aside id="menuLateral">
+        <div class="topoMenu"></div>
+    <ul id="itensMenuLateral">
+        <li><a class="itemMenu" href="../html/inicio.html" target="_self"><i class="fa-solid fa-house"></i> Início</a></li>
+        <li><a class="itemMenu" href="../html/verificar noticia.html" target="_self"><i class="fa-solid fa-magnifying-glass"></i> VerificadorIA</a></li>
+        <li><a class="itemMenu" href="../html/checagens.html" target="_self"><i class="fa-solid fa-book"></i> Notícias verificadas</a></li>
+        <li><a class="itemMenu" href="../html/sobre nos.html" target="_self"><i class="fa-solid fa-circle-exclamation"></i> Sobre nós</a></li>
+    </ul>
+    <div class="usuario">
+        <a id="login" href="../html/perfil usuario.html" target="_self"><i class="fa-solid fa-circle-user"></i> Perfil do usuário</a>
+    </div>
+        </aside>
+
+    <!--Cabeçalho site-->
+    <header class="cabecalhoInicio">
+    <div>
+        <img src="../assets/Logo Confirma.ai.png" alt="Logo do site" class="logoSiteCabecalho">
+    </div>
+    <div class="blocoInformacoes"> 
+        <h1 id="nomeSiteCabecalho">Confirma.ai
+            <i class="raioCabecalho fa-solid fa-bolt"></i>
+        </h1>
+    </div>
+        <p id="descricaoSiteCabecalho">
+            O Confirma.ai combina Inteligência Artificial e análise de informações para verificar notícias, identificar possíveis fake news e apresentar uma avaliação clara sobre a confiabilidade do conteúdo.
+        </p>
+
+    <!--Sobre nós e métodos de checagem no cabeçalho-->
+    <div>
+        <ul class="botoesCabecalho">
+        <li id="sobreNos"><a href="../html/sobre nos.html" target="_self"><i class="fa-solid fa-circle-exclamation"></i> Sobre nós</a></li>
+        <li id="metodosChecagem"><a href="../html/metodos de checagem.html" target="_self"><i class="fa-solid fa-magnifying-glass"></i> Métodos de checagem</a></li>
+        </ul>
+    </div>
+    </header>
+
+    <!--Barra de navegação horizontal-->
+    <nav class="barraNavegacao">
+        <ul class="paginas">
+        <li><a href="../html/inicio.html" target="_self">Início</a></li>
+        <li><a href="../html/checagens.html" target="_self">Checagens</a></li>
+        <li><a href="../html/em alta.html" target="_self">Em Alta</a></li>
+        <li><a href="../html/verificar noticia.html" target="_self">Verificar Notícia</a></li>
+        </ul>
+    </nav>
+
+    <!--Aqui é onde deve ficar algumas das verificações recentes, 
+    clicando no botão ver mais levará o usuário ao restante das notícias 
+    na página de checagens, lembrando que o filtro deve sempre aparecer 
+    na frente das notícias-->
+
+    <!--Botão ver mais que leva as checagens-->
+    <div>
+        <ul class="botaoVerMais">
+        <li id="verMaisNoticias"><a href="../html/checagens.html" target="_self" class="botaoVerMais">Ver mais <i class="fa-solid fa-arrow-right"></i></a></li>
+        </ul>
+    </div>
+
+    <!--Filtro notícias-->
+     <div>
+        <h3 class="verificacoesRecentes"> Verificações recentes</h3>
+    </div>
+    <div class="filtroNoticias">
+      <button type="button" id="abrirFecharFiltro" aria-expanded="false">
+      <i id="filtroElemento" class="fa-solid fa-sliders iconeTopo"></i>
+      </button>
+    <div id="blocoFiltro" class="blocoFiltroInformacoes escondido">
+      <i class="categorias">Status de verificação</i>
+    <div class="blocoCategorias">
+      <button type="button" class="abrirFecharCategorias botoesCategorias" aria-expanded="false">
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="variasOpcoes escondido">
+      <label class="opcoesFiltro">
+        <i>Verdadeira</i>
+        <input type="checkbox" value="Verdadeira">
+      </label>
+      <label class="opcoesFiltro">
+        <i>Falso</i>
+        <input type="checkbox" value="Falso">
+      </label>
+      <label class="opcoesFiltro">
+        <i>Parcialmente Verdadeira</i>
+        <input type="checkbox" value="Parcialmente Verdadeira">
+      </label>
+      <label class="opcoesFiltro">
+        <i>Parcialmente Falsa</i>
+        <input type="checkbox" value="Parcialmente Falsa">
+      </label>
+      </div>
+      </div>
+      <i class="categorias">Categoria</i>
+    <div class="blocoCategorias">
+      <button type="button" class="abrirFecharCategorias botoesCategorias" aria-expanded="false">
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="variasOpcoes tags escondido">
+      <label class="tagsItens">
+        <input type="checkbox" value="Cinema">
+        <i class="tag tagCinema">Cinema</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Esportes">
+        <i class="tag tagEsportes">Esportes</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Entretenimento">
+        <i class="tag tagEntretenimento">Entretenimento</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Clima">
+        <i class="tag tagClima">Clima</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Saúde">
+        <i class="tag tagSaude">Saúde</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Política">
+        <i class="tag tagPolitica">Política</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Tecnologia">
+        <i class="tag tagTecnologia">Tecnologia</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Celebridades">
+        <i class="tag tagCelebridades">Celebridades</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Educação">
+        <i class="tag tagEducacao">Educação</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Moda">
+        <i class="tag tagModa">Moda</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Música">
+        <i class="tag tagMusica">Música</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Redes sociais">
+        <i class="tag tagRedesSociais">Redes sociais</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Meio ambiente">
+        <i class="tag tagMeioAmbiente">Meio ambiente</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Ciência">
+        <i class="tag tagCiencia">Ciência</i>
+      </label>
+      <label class="tagsItens">
+        <input type="checkbox" value="Internacional">
+        <i class="tag tagInternacional">Internacional</i>
+      </label>
+    </div>
+    </div>
+      <i class="categorias">Data</i>
+    <div class="blocoCategorias">
+      <button type="button" class="abrirFecharCategorias botoesCategorias" aria-expanded="false">
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+      <div class="variasOpcoes escondido">
+      <label class="opcoesFiltro">
+        <i>Hoje</i>
+        <input type="checkbox" value="Hoje">
+      </label>
+      <label class="opcoesFiltro">
+        <i>7 dias</i>
+        <input type="checkbox" value="7 dias">
+      </label>
+      <label class="opcoesFiltro">
+        <i>30 dias</i>
+        <input type="checkbox" value="30 dias">
+      </label>
+    </div>
+    </div>
+    </div>
+    </div>
+
+    <script src="../js/javascript.js"></script>
+</body>
+</html>

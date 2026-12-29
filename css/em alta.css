@@ -1,0 +1,371 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+}
+
+/*Fundo site*/
+body{
+    background-color: #f8f9fc;
+}
+
+/*Barra de pesquisa*/
+.barraPesquisa{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    background-image: linear-gradient(135deg, #200e60, #1a25ad);
+    top: 3.5rem;
+    right: -5rem;
+    z-index: 7;
+    padding: 0rem 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 3px solid #ffffff;
+    border-radius: 2rem;
+    filter: drop-shadow(0 0 0.3rem #ffffff);
+}
+.caixa{
+    border: none;
+    background: none;
+    outline: none;
+    padding: 0;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 2.5rem;
+}
+#lupaPesquisa{
+    font-size: 1.4rem;
+    color: #ffffff;
+}
+/*Menu lateral*/
+#abrirFecharMenu{
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 2rem;
+    left: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    z-index: 5;
+    position: absolute;
+}
+#fundoMenu{
+    visibility: hidden;
+    z-index: 3;
+    position: fixed;
+    inset: 0;
+    opacity: 0;
+}
+#fundoMenu.ativo{
+    visibility: visible;
+}
+#menuLateral{
+    background-color: #000f42;
+    top: 0rem;
+    height: 100vh;
+    width: 20rem;
+    padding: 1.5rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 4;
+    position: fixed;
+    user-select: none;
+    -webkit-user-select: none;
+}
+#menuLateral.aberto{
+    transform: translateX(0);
+}
+.topoMenu{
+    height: 4.2rem;
+   
+    margin-bottom: 0.7rem;
+    border-bottom: 0.2rem solid;
+    border-image: linear-gradient(90deg, #1a25ad, #200e60) 1;
+}
+#itensMenuLateral{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+.itemMenu, #login{
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 0.5rem 0.5rem;
+    border-radius: 0.6rem;
+}
+.itemMenu i, #login i{
+    font-size: 1.2rem;
+    width: 1.3rem;
+    text-align: center;
+}
+.usuario{
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 0.2rem solid;
+    border-image: linear-gradient(90deg, #1a25ad, #200e60) 1;
+}
+
+/*Cabeçalho site*/
+.cabecalhoInicio{
+    background-color: #190e61;
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 2rem;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.blocoInformacoesCabecalho{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+.raioCabecalho{
+    color: #f7d303;
+    font-size: 4.5rem;
+    text-align: relative;
+    position: absolute;
+    top: 50%;
+    left: -1%;
+    z-index: -1;
+    transform: translate(-50%, -50%);
+    user-select: none;
+}
+#nomeSiteCabecalho{
+    font-size: 4rem;
+    font-weight: 700;
+    color:#ffffff;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 0 2px #ffffff);
+}
+
+/*Barra de navegação horizontal*/
+.barraNavegacao{
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.paginas{
+    color: #000000;
+    display: flex;
+    list-style: none;
+    gap: 5rem;
+}
+.paginas a{
+    color: #000000;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 1rem 1rem;
+    display: inline-block;
+}
+.paginas a:hover{
+    transform: translateY(1px);
+}
+
+/*Aqui é onde por a estilização dos cards das notícias em alta*/
+
+/*Filtro notícias*/
+.escondido{
+    display: none !important;
+}
+.filtroNoticias{
+    margin: 1.5rem;
+    margin-right: 4rem;
+    position: relative;
+    justify-content: flex-end;
+    display: flex;
+}
+#abrirFecharFiltro{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+#filtroElemento{
+    font-size: 1.6rem;
+    color: #000000;
+}
+#blocoFiltro{
+    width: 24rem;
+    background: #ffffff;
+    border: 0.1rem solid #000000;
+    border-radius: 0.3rem;
+    box-shadow: 0 0.2rem 0.4rem rgba(0, 0, 0, 0.2); 
+    padding: 0.3rem 0.6rem;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.blocoFiltroInformacoes{
+    position: absolute;
+    margin-top: 1.5rem;
+    top: 1.5rem;
+    right: 0;
+    height: auto;
+}
+.blocoCategorias{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+.categorias{
+    font-size: 1.2rem;
+    font-weight: 500;
+    font-style: normal;
+    color: #000000;
+}
+.botoesCategorias{
+    font-size: 1rem;
+    display: flex;
+    justify-content:left;
+    width: 100%;
+    background: #ffffff;
+    border: 0.1rem solid #000000;
+    border-radius: 0.3rem;
+    box-shadow: 0 0.2rem 0.4rem rgba(0, 0, 0, 0.2); 
+    padding: 0.3rem 0.6rem;
+    cursor: pointer;
+}
+.botoesCategorias i {
+    transition: transform 0.2s ease;
+}
+.variasOpcoes{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.3rem 0.6rem;
+    background: #f8f9fc;
+    border: 0.1rem solid #000000;
+    border-radius: 0.3rem;
+}
+.opcoesFiltro{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 21rem;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #000000;
+}
+.opcoesFiltro i{
+    font-style: normal;
+}
+.opcoesFiltro input[type="checkbox"]{
+    appearance: none;
+    -webkit-appearance: none;
+    width: 1rem;
+    height: 1rem;
+    border: 0.1rem solid #000000;
+    border-radius: 25rem;
+    background-color: #ffffff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+.opcoesFiltro input[type="checkbox"]:checked::after{
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 25rem;
+    background-color: #000000;
+}
+.tags{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.2rem;
+    padding: 0.3rem 0.6rem;
+}
+.tagsItens input[type="checkbox"]{
+  display: none;
+}
+.tag{
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 5rem;
+    border: 0.1rem solid transparent;
+    font-size: 1rem;
+    font-weight: 450;
+    font-style: normal;
+    color: #000000;
+    cursor: pointer;
+}
+.tagsItens input[type="checkbox"]:checked+.tag{
+    border-color: #000000;
+}
+.tagCinema{
+    background-color: #ff9797;
+}
+.tagEsportes{
+    background-color: #ffea96;
+}
+.tagEntretenimento{
+    background-color: #fdeeaf;
+}
+.tagClima{
+    background-color: #7d8dd4;
+}
+.tagSaude{
+    background-color: #dbeafe;
+}
+.tagPolitica{
+    background-color: #fbd8aa;
+}
+.tagTecnologia{
+    background-color: #bfe8ff;
+}
+.tagCelebridades{
+    background-color: #f5e3e2;
+}
+.tagEducacao{
+    background-color: #d5c3f8;
+}
+.tagModa{
+    background-color: #e5c1ef;
+}
+.tagMusica{
+    background-color: #8b7fd6;
+}
+.tagRedesSociais{
+    background-color: #bdd8dd;
+}
+.tagMeioAmbiente{
+    background-color: #b2dba1;
+}
+.tagCiencia{
+    background-color: #a0ddc0;
+}
+.tagInternacional{
+    background-color: #c49b82;
+}
