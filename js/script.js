@@ -1,0 +1,30 @@
+const caixaPergunta = document.getElementById("pergunta");
+const conversa = document.getElementById("conversa");
+
+function enviarMensagem() {
+    const texto = caixaPergunta.value.trim();
+
+    if (texto === "") return;
+
+    const mensagemUsuario = document.createElement("div");
+    mensagemUsuario.className = "mensagem-usuario";
+    mensagemUsuario.textContent = texto;
+    conversa.appendChild(mensagemUsuario);
+
+    caixaPergunta.value = "";
+
+    const mensagemIA = document.createElement("div");
+    mensagemIA.className = "mensagem-ia";
+    mensagemIA.textContent = "•••";
+    conversa.appendChild(mensagemIA);
+
+    setTimeout(() => {
+        mensagemIA.textContent = "Forma demonstrativa";
+    }, 1200);
+}
+
+caixaPergunta.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        enviarMensagem();
+    }
+});
