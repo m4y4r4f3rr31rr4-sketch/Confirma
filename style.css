@@ -135,7 +135,7 @@ h1 {
     display: flex;
     align-items: center;
     gap: 12px;
-    width: 100%;
+    width: min(100%, 660px);
     max-width: 660px;
     min-height: 60px;
     padding: 12px 18px;
